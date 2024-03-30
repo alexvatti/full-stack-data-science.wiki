@@ -53,4 +53,4 @@ Want to become a data scientist? These below-mentioned skills will help you to g
 * Explore how acquired skills can be applied to solve real-world business problems.
 * Consider how to monetize your skills and manage associated risks.
 
-![](https://in.images.search.yahoo.com/search/images;_ylt=Awr1SUPbmwdmhAQAcUK7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=data+science+-+pyhton+%2B+statiscs+%2B+data+images&fr2=piv-web&type=E210IN714G91826&fr=mcafee#id=17&iurl=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F1%2F56f2b680-adab-11e8-b2c3-ed9b9fa40148%2F1598613292247.png%3Ffm%3Dpng%26auto%3Dformat%26blur%3D500&action=click)
+![(https://in.images.search.yahoo.com/search/images;_ylt=Awr1SUPbmwdmhAQAcUK7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=data+science+-+pyhton+%2B+statiscs+%2B+data+images&fr2=piv-web&type=E210IN714G91826&fr=mcafee#id=17&iurl=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F1%2F56f2b680-adab-11e8-b2c3-ed9b9fa40148%2F1598613292247.png%3Ffm%3Dpng%26auto%3Dformat%26blur%3D500&action=click)]
